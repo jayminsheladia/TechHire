@@ -4,14 +4,6 @@
 
 TechHire is a full-stack AI-powered job search platform for CS students and new-grad engineers. It aggregates listings from multiple sources, lets you filter by skill/salary/visa/work-mode, answers questions about the postings with cited sources (RAG), recommends similar roles, generates AI job summaries with a multi-model LangGraph ensemble, and scores your resume against any job description.
 
-**Live demo:** _add your deployed URL here after following [DEPLOYMENT.md](DEPLOYMENT.md)_
-
----
-
-## Screenshots
-
-> _Add screenshots/GIF here — run `npm run dev` in `frontend/`, then capture: the jobs grid with filters open, a job's AI summary panel, and the resume checker results. A picture here does more for a recruiter skimming this page than any bullet list below._
-
 ---
 
 ## Architecture
